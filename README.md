@@ -13,7 +13,7 @@ Software engineer. I build developer tools and ship them in the open.
 
 ### 🚢 Recently shipped
 
-- **[Vibe Table](https://github.com/idnk2203/vibe-table)** `v1.0.0` — a story-state kanban for Claude Code with a daily/weekly reconciliation ritual, behind a hard gate that blocks edits to your product surfaces until you've reconciled the board. MIT.
+- **[4loops](https://github.com/idnk2203/4loops)** `v2.0.0` — a story-state kanban for Claude Code with a daily/weekly reconciliation ritual, behind a hard gate that blocks edits to your product surfaces until you've reconciled the board. MIT. *(formerly Vibe Table)*
 
 ### 🧠 Learned building it
 
