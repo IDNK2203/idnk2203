@@ -1,31 +1,46 @@
 <!--
   Repo name matches my GitHub username → renders on github.com/idnk2203.
-  Keep it minimal: what I shipped, what I learned, what I build with. Add one line per public drop.
+  Shape: who + where to find me → what I can do → what I'm building → interests,
+  then stack + languages. No goals/roadmap here.
 -->
 
-## Ese Idukpaye
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bls-banner.svg">
+  <img src="assets/bls-banner-excalidraw.png" alt="build · learn · share — in the open" width="100%">
+</picture>
 
-Software engineer. I build developer tools and ship them in the open.
+# Ese Idukpaye
 
-[LinkedIn](https://linkedin.com/in/idnk2203) · [dev.to](https://dev.to/idnk2203) · [X](https://x.com/idnk2203) · bls.share *(soon)*
+Software engineer, 4 years building for the web. These days most of my energy goes into agentic AI: harnesses, workflow rails, and tools that make AI agents actually usable day to day.
+
+[LinkedIn](https://linkedin.com/in/idnk2203) · [dev.to](https://dev.to/idnk2203) · [X](https://x.com/idnk2203)
+
+### What I do
+
+- **AI automation** — agent harnesses, Claude Code plugins (skills, hooks, slash commands), MCP integrations, eval-gated pipelines
+- **Full-stack web engineering** — product features end to end, API design through UI
+- **Developer tooling** — CLIs, workflow enforcement rails, repo furniture that makes projects usable in the open
+
+### Currently building
+
+Open-source agentic developer tooling: tools that give AI agents structure to work inside, shipped in the open.
+
+- **[4loops](https://github.com/idnk2203/4loops)** — a story-state kanban for Claude Code with a daily/weekly reconciliation ritual behind a hard gate: orient before you execute. MIT.
+- More in the same space, personal builds and experiments alike: publishing rails, project-level boards, agent-run documentation.
+
+### Current interests
+
+Agentic applications (multi-step, tool-using, self-correcting) · human-in-the-loop workflow design · AI-native developer experience.
 
 ---
 
-### 🚢 Recently shipped
+### Stack
 
-- **[4loops](https://github.com/idnk2203/4loops)** `v2.0.0` — a story-state kanban for Claude Code with a daily/weekly reconciliation ritual, behind a hard gate that blocks edits to your product surfaces until you've reconciled the board. MIT. *(formerly Vibe Table)*
-
-### 🧠 Learned building it
-
-- **Hard gates beat nudges.** Advisory reminders get ignored; an *enforced* ritual is what actually changes behavior.
-- **Onboarding is the first reconciliation, not a tour.** A fresh install should land on a board full of your real work, never an empty template.
-- **Claude Code plugins have three independent switches** — marketplace (global), enablement (user / project / local scope), activation (per-directory). Conflating them is the top "why isn't it working here?"
-- **Small parsing truths bite.** A board read with `awk -F'|'` silently eats any `|` in a title — fix it with a visual lookalike, not a backslash escape.
-
-### 🛠 Stack
-
-- **Languages** — TypeScript · JavaScript · Python · Go · Bash
 - **Web** — React · Next.js · Node · Express · GraphQL
 - **Data** — MongoDB · Redis
 - **AI / agents** — Claude API (Anthropic SDK) · MCP · Claude Code plugins
 - **Tooling** — Git · GitHub Actions · Docker
+
+### Languages
+
+TypeScript · JavaScript · Python · Go · Bash

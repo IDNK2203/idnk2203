@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 500" width="1500" height="500">
+  <!--
+    build · learn · share — light-background variant of bls-banner.svg
+    Same geometry; colors swapped for light mode / light-theme socials.
+  -->
+  <defs>
+    <style>
+      .hand { font-family: 'Virgil', 'Segoe Print', 'Bradley Hand', 'Comic Sans MS', cursive; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1500" height="500" fill="#fdfdfb"/>
+
+  <!-- BUILD box: rough double-pass stroke -->
+  <path d="M 246 172 C 330 168, 430 170, 506 173 C 512 174, 515 178, 515 184 C 517 212, 516 248, 514 270 C 514 276, 510 279, 504 279 C 420 282, 330 280, 248 278 C 242 278, 238 274, 238 268 C 236 240, 236 208, 237 180 C 237 175, 241 172, 246 172 Z"
+        fill="none" stroke="#22252b" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M 249 175 C 332 171, 428 173, 503 176 C 509 177, 512 181, 512 187 C 514 213, 513 246, 511 267 C 511 272, 507 275, 502 275 C 421 278, 333 277, 251 275 C 246 275, 242 271, 242 266 C 240 239, 240 209, 241 183 C 241 178, 244 175, 249 175 Z"
+        fill="none" stroke="#22252b" stroke-width="1.5" opacity="0.35" stroke-linecap="round"/>
+  <text x="375" y="224" class="hand" font-size="52" letter-spacing="6" fill="#22252b"
+        text-anchor="middle" dominant-baseline="central">BUILD</text>
+
+  <!-- LEARN box -->
+  <path d="M 621 172 C 705 168, 805 170, 881 173 C 887 174, 890 178, 890 184 C 892 212, 891 248, 889 270 C 889 276, 885 279, 879 279 C 795 282, 705 280, 623 278 C 617 278, 613 274, 613 268 C 611 240, 611 208, 612 180 C 612 175, 616 172, 621 172 Z"
+        fill="none" stroke="#22252b" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M 624 175 C 707 171, 803 173, 878 176 C 884 177, 887 181, 887 187 C 889 213, 888 246, 886 267 C 886 272, 882 275, 877 275 C 796 278, 708 277, 626 275 C 621 275, 617 271, 617 266 C 615 239, 615 209, 616 183 C 616 178, 619 175, 624 175 Z"
+        fill="none" stroke="#22252b" stroke-width="1.5" opacity="0.35" stroke-linecap="round"/>
+  <text x="750" y="224" class="hand" font-size="52" letter-spacing="6" fill="#22252b"
+        text-anchor="middle" dominant-baseline="central">LEARN</text>
+
+  <!-- SHARE box -->
+  <path d="M 996 172 C 1080 168, 1180 170, 1256 173 C 1262 174, 1265 178, 1265 184 C 1267 212, 1266 248, 1264 270 C 1264 276, 1260 279, 1254 279 C 1170 282, 1080 280, 998 278 C 992 278, 988 274, 988 268 C 986 240, 986 208, 987 180 C 987 175, 991 172, 996 172 Z"
+        fill="none" stroke="#22252b" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M 999 175 C 1082 171, 1178 173, 1253 176 C 1259 177, 1262 181, 1262 187 C 1264 213, 1263 246, 1261 267 C 1261 272, 1257 275, 1252 275 C 1171 278, 1083 277, 1001 275 C 996 275, 992 271, 992 266 C 990 239, 990 209, 991 183 C 991 178, 994 175, 999 175 Z"
+        fill="none" stroke="#22252b" stroke-width="1.5" opacity="0.35" stroke-linecap="round"/>
+  <text x="1125" y="224" class="hand" font-size="52" letter-spacing="6" fill="#22252b"
+        text-anchor="middle" dominant-baseline="central">SHARE</text>
+
+  <!-- arrow: BUILD -> LEARN -->
+  <path d="M 524 227 C 548 220, 570 226, 601 224" fill="none" stroke="#22252b" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M 588 214 C 594 218, 599 221, 604 224 C 598 227, 592 231, 587 235" fill="none" stroke="#22252b" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- arrow: LEARN -> SHARE -->
+  <path d="M 899 227 C 923 220, 945 226, 976 224" fill="none" stroke="#22252b" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M 963 214 C 969 218, 974 221, 979 224 C 973 227, 967 231, 962 235" fill="none" stroke="#22252b" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- loop arrow: SHARE back to BUILD (accent) -->
+  <path d="M 1120 287 C 1160 340, 1080 368, 750 371 C 440 374, 352 344, 373 296"
+        fill="none" stroke="#0d9488" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M 362 309 C 366 302, 370 296, 374 291 C 377 297, 381 304, 385 310" fill="none" stroke="#0d9488" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="750" y="345" class="hand" font-size="24" letter-spacing="3" fill="#0d9488"
+        text-anchor="middle" dominant-baseline="central">in the open</text>
+
+  <!-- handle, top-right (inside LinkedIn crop safe area) -->
+  <text x="1460" y="142" class="hand" font-size="26" fill="#6b7280" text-anchor="end">@idnk2203</text>
+</svg>
